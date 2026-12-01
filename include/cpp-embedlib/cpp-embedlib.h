@@ -2,6 +2,9 @@
 // SPDX-License-Identifier: MIT
 #pragma once
 
+#define CPPEMBEDLIB_VERSION     "0.1.0"
+#define CPPEMBEDLIB_VERSION_NUM "0x000100"
+
 #include <algorithm>
 #include <cstddef>
 #include <cstdint>
